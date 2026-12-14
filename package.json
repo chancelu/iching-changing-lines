@@ -14,7 +14,7 @@
     }
   },
   "bin": {
-    "iching-changing-lines": "./bin/cli.mjs"
+    "iching-changing-lines": "bin/cli.mjs"
   },
   "files": [
     "src/",
@@ -45,7 +45,7 @@
   "homepage": "https://www.yarrow.life/tools/changing-lines-calculator",
   "repository": {
     "type": "git",
-    "url": "https://github.com/chancelu/iching-changing-lines.git"
+    "url": "git+https://github.com/chancelu/iching-changing-lines.git"
   },
   "bugs": {
     "url": "https://github.com/chancelu/iching-changing-lines/issues"
