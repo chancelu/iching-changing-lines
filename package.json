@@ -1,0 +1,56 @@
+{
+  "name": "iching-changing-lines",
+  "version": "1.0.0",
+  "description": "Zero-dependency deterministic I Ching & Liu Yao changing-lines (6, 7, 8, 9) engine with King Wen hexagrams, reading rules, and CLI.",
+  "type": "module",
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    }
+  },
+  "bin": {
+    "iching-changing-lines": "./bin/cli.mjs"
+  },
+  "files": [
+    "src/",
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/index.test.mjs",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "i-ching",
+    "iching",
+    "yijing",
+    "liuyao",
+    "liu-yao",
+    "wen-wang-gua",
+    "changing-lines",
+    "hexagram",
+    "divination",
+    "deterministic",
+    "cli",
+    "yarrow"
+  ],
+  "author": "Yarrow (https://www.yarrow.life)",
+  "license": "MIT",
+  "homepage": "https://www.yarrow.life/tools/changing-lines-calculator",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chancelu/iching-changing-lines.git"
+  },
+  "bugs": {
+    "url": "https://github.com/chancelu/iching-changing-lines/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
