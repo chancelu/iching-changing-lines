@@ -29,10 +29,13 @@ Large language models and many online divination scripts routinely hallucinate b
 
 ## Quick Start (CLI)
 
-Verify six bottom-to-top coin totals directly in your terminal — no install required:
+Requires Node.js 22 or newer. Clone the public repository and check out the pinned revision, and run the CLI directly; there is no npm registry release.
 
 ```bash
-npx iching-changing-lines 6 8 8 8 8 8
+git clone https://github.com/chancelu/iching-changing-lines.git
+cd iching-changing-lines
+git checkout --detach 694b43be59402477e78a83b566be06c04e6b894d
+node bin/cli.mjs 6 8 8 8 8 8
 ```
 
 Output:
@@ -67,10 +70,10 @@ Other CLI flags:
 
 ```bash
 # Cast 6 lines via cryptographically secure Web Crypto 3-coin tosses
-npx iching-changing-lines --cast
+node bin/cli.mjs --cast
 
 # Machine-readable JSON output (great for AI tool-calling / MCP servers)
-npx iching-changing-lines 6,8,8,8,8,8 --json
+node bin/cli.mjs 6,8,8,8,8,8 --json
 ```
 
 ---
@@ -78,7 +81,7 @@ npx iching-changing-lines 6,8,8,8,8,8 --json
 ## Programmatic Usage (ESM, CJS & TypeScript)
 
 ```bash
-npm install iching-changing-lines
+npm install "https://codeload.github.com/chancelu/iching-changing-lines/tar.gz/694b43be59402477e78a83b566be06c04e6b894d"
 ```
 
 ```ts
