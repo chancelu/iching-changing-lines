@@ -15,11 +15,11 @@ const rawValues = args.filter((a) => !a.startsWith('-'));
 function printHelp() {
   process.stdout.write(`iching-changing-lines — Deterministic I Ching & Liu Yao changing-lines calculator
 
-Usage:
-  npx iching-changing-lines <l1> <l2> <l3> <l4> <l5> <l6>   Calculate from 6 bottom-to-top values (6, 7, 8, 9)
-  npx iching-changing-lines 6,8,8,8,8,8                     Comma-separated input also supported
-  npx iching-changing-lines --cast                          Toss 3 coins 6 times via Web Crypto
-  npx iching-changing-lines 6 8 8 8 8 8 --json              Machine-readable JSON output
+From a checkout (Node.js 22 or newer):
+  node bin/cli.mjs <l1> <l2> <l3> <l4> <l5> <l6>   Calculate from 6 bottom-to-top values (6, 7, 8, 9)
+  node bin/cli.mjs 6,8,8,8,8,8                     Comma-separated input also supported
+  node bin/cli.mjs --cast                          Toss 3 coins 6 times via Web Crypto
+  node bin/cli.mjs 6 8 8 8 8 8 --json              Machine-readable JSON output
 
 Rule reminder:
   6 = Old Yin (changes to Yang)   |  7 = Young Yang (static)
