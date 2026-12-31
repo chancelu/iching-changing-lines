@@ -3,7 +3,7 @@
 > **Zero-dependency, deterministic I Ching & Liu Yao (六爻) changing-lines engine (6, 7, 8, 9) — with all 64 King Wen hexagrams, Zhu Xi 0–6 reading rules, Web Crypto 3-coin tossing, TypeScript types, and CLI.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-gold.svg)](LICENSE)
-[![Node.js >= 18](https://img.shields.io/badge/node-%3E%3D18.0.0-brightgreen.svg)](package.json)
+[![Node.js >= 22](https://img.shields.io/badge/node-%3E%3D22.0.0-brightgreen.svg)](package.json)
 
 **Live no-login interactive calculator & full 9-step Najia workbench:**
 - Changing Lines Calculator (EN): [yarrow.life/tools/changing-lines-calculator](https://www.yarrow.life/tools/changing-lines-calculator)
